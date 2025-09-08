@@ -1,3 +1,11 @@
+# GRUPO
+PAHCECO  ISRAEL 
+RAMOS FELIX
+ORTEGA JORGUE
+CHÉVEZ MARIA
+QUINTANA GÉNESIS
+
+
 # 📌 Formulario de Registro en HTML, CSS y JavaScript
 
 Este proyecto es un formulario de registro básico desarrollado con **HTML5**, **CSS3** y **JavaScript puro (Vanilla JS)**.  
